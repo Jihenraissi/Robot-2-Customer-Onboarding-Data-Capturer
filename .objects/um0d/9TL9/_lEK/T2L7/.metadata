@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Female",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "T2L7wyJTG0iaHK8ZKP_YEg",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/T2L7wyJTG0iaHK8ZKP_YEg",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T20:20:16.115Z",
+  "Updated": "2025-11-26T20:20:16.115Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

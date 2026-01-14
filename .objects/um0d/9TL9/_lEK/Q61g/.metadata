@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Male",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Q61gB6MeuUmW_-DpZDJ82g",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/Q61gB6MeuUmW_-DpZDJ82g",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T20:12:24.5452785Z",
+  "Updated": "2025-11-26T20:12:24.5452785Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

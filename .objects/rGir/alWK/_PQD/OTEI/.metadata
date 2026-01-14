@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Home",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "OTEIKPLDOk-b4D9-WMQ2KA",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/OTEIKPLDOk-b4D9-WMQ2KA",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_PQDfgYVaUma9TO6tVF3yA",
+  "Created": "2025-11-26T16:48:23.9468573Z",
+  "Updated": "2025-11-26T16:48:23.9468573Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

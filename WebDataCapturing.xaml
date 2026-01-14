@@ -1,0 +1,418 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="WebDataCapturing" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_CustomerData" Type="InArgument(sd:DataTable)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>WebDataCapturing_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="WebDataCapturing" sap:VirtualizedContainerService.HintSize="929.3333333333333,4690" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Workfor Starting" sap:VirtualizedContainerService.HintSize="560,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Starting WebDataCapturing&quot;]" />
+    <ui:Comment DisplayName="IMPORTANT! SIGN IN" sap:VirtualizedContainerService.HintSize="560,128" sap2010:WorkflowViewState.IdRef="Comment_1" Text="// Ensure you're signed into https://www.theautomationchallenge.com/crm and are not using an incognito browser" />
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" ContinueOnError="False" DisplayName="Attatch to Chrome and Navigate to CRM" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="560,4362.666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen]" ScopeGuid="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Version="V2" WebDriverMode="[UiPath.UIAutomationNext.Enums.NWebDriverMode.Disabled]" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="558,4168" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[in_CustomerData]" DisplayName="For Each Customer in dt_CustomerData" sap:VirtualizedContainerService.HintSize="524,4108" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="522,3929.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="488,3869.3333333333335" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                      <TryCatch.Try>
+                        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="486,3242" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <WriteLine DisplayName="Log Next Row to Process" sap:VirtualizedContainerService.HintSize="452,128" sap2010:WorkflowViewState.IdRef="WriteLine_2" Text="[&quot;Processing: &quot;+CurrentRow(&quot;first name&quot;).ToString+&quot; &quot;+CurrentRow(&quot;last name&quot;).ToString]" />
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'First'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;first name&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="3101ee2e-63ef-47cb-9833-342fae471d7c" ContentHash="BnjXvriG3kaE85bfk7cdXw" CvElementArea="141, 374, 305, 56" CvType="InputBox" DesignTimeRectangle="144, 376, 300, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='input' class='bubble-element Input a1764174220534x1543' matching:class='fuzzy' fuzzylevel:class='0.0' aaname='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ebe624d4-a725-47f6-a393-48ad8bbf9b57" InformativeScreenshot="2f4f333accfea90460235856cd61dec4.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/vXrAyZ18wkaDp0o4mp-rvw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="None">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="3101ee2e-63ef-47cb-9833-342fae471d7c" CvTextArea="62, 383, 57, 21" CvTextArgument="First:" CvType="Text" DesignTimeRectangle="63, 376, 81, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='First:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='First:' /&gt;" Guid="b9b51eb6-c8a1-4833-8b84-ecea687ae160" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'Last'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;last name&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="0a92b126-7372-4db0-bc68-e4cab94ca32f" ContentHash="XVJPwIKoCEmFNr_aENDxpQ" CvElementArea="140, 437, 306, 55" CvType="InputBox" DesignTimeRectangle="144, 439, 300, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='5' tag='INPUT' type='input' class='bubble-element Input a1764175440060x1543' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="17c0acb7-4173-4a72-8ea1-730a1f89737d" InformativeScreenshot="d45c1fda5d2fd55f765b6715b8690d16.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/Y3E-T3JAPUC-6YRcLtXPDw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="0a92b126-7372-4db0-bc68-e4cab94ca32f" CvTextArea="62, 447, 54, 19" CvTextArgument="Last:" CvType="Text" DesignTimeRectangle="63, 439, 81, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Last:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Last:' /&gt;" Guid="b75ab95a-25ac-439f-bed3-bb549dcad231" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'Address'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;address&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="0320d089-9502-4a7c-b956-3477565f3672" ContentHash="SSW-HMpGuUG6qwrDGbujuw" CvElementArea="673, 374, 256, 56" CvType="InputBox" DesignTimeRectangle="677, 376, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='7' tag='INPUT' type='input' class='bubble-element Input a1764175440060x1543' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="2ee60ee1-d3c6-4b66-a2e9-7bccc06af017" InformativeScreenshot="acaae65a2e59bd43c7a0df00910da1e7.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/5MTFlZRTJ0irX01h1F6teg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="0320d089-9502-4a7c-b956-3477565f3672" CvTextArea="543, 383, 93, 21" CvTextArgument="Address:" CvType="Text" DesignTimeRectangle="545, 376, 132, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Address: ' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Address:' /&gt;" Guid="a6e803ac-897e-4e31-9f4e-d3bad9c86fbf" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'City'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;city&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" ContentHash="QVKJ_1lA6kKa5Vs53_dweA" CvElementArea="673, 437, 257, 55" CvType="InputBox" DesignTimeRectangle="677, 439, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='8' tag='INPUT' type='input' class='bubble-element Input a1764175440060x1543' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b3b90d0d-93e2-4819-b260-2eb5b2c18064" InformativeScreenshot="ff8190adfe1178af1482e5b4331f7e7e.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/ubUsW35LukGLssl9Kfpmfw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" CvTextArea="543, 447, 48, 25" CvTextArgument="City:" CvType="Text" DesignTimeRectangle="545, 439, 132, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='City:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='City:' /&gt;" Guid="3184f71c-ce02-4a92-8db8-a497c721a40f" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'Home'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;home phone&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" ContentHash="-PPbj5ZTa0m5meni9-aFjw" CvElementArea="1139, 379, 256, 55" CvType="InputBox" DesignTimeRectangle="1142, 381, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='10' tag='INPUT' type='input' class='bubble-element Input a1764175440060x1543' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6645cdf7-e0bf-4fd7-bbd7-eef31eb0ac4d" InformativeScreenshot="f7c3cea89396936ff6952d5a05dd3ca7.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/OTEIKPLDOk-b4D9-WMQ2KA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" CvTextArea="1013, 389, 69, 21" CvTextArgument="Home:" CvType="Text" DesignTimeRectangle="1014, 381, 128, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Home:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Home:' /&gt;" Guid="3e288be2-cb5a-4f27-a85a-c54a885bc00e" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'Work'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;work phone&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" ContentHash="RrUO4oMvjkiOoJwCEgQRHw" CvElementArea="1138, 441, 257, 57" CvType="InputBox" DesignTimeRectangle="1142, 444, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='11' tag='INPUT' type='input' class='bubble-element Input a1764175440060x1543' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="095f8d30-29b7-43dd-b4e4-474dc0ab850b" InformativeScreenshot="5029efef2e543f1a3daec189a94af65f.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/rSP89PrgBkC5VC2G57A8qw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" CvTextArea="1013, 455, 61, 21" CvTextArgument="Work:" CvType="Text" DesignTimeRectangle="1014, 447, 128, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Work:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Work:' /&gt;" Guid="021d6da4-bc4f-4277-92f7-775755d0558a" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'Personal'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;personal email&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" ContentHash="s0cf8ULWpkWyyi_POzJ3xw" CvElementArea="1610, 374, 257, 56" CvType="InputBox" DesignTimeRectangle="1613, 376, 251, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='email' class='bubble-element Input a1764175440060x1543' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d37fe408-c422-4e95-87e1-97840ddfb7da" InformativeScreenshot="d8629558051982ccd792d431160fc881.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/2H9qXccVUEepL4VYaVSJ4Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" CvTextArea="1482, 387, 99, 19" CvTextArgument="Personal:" CvType="Text" DesignTimeRectangle="1484, 379, 129, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Personal:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Personal:' /&gt;" Guid="f23bc566-dfca-46f2-9029-71804121bb59" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <uix:NTypeInto ActivateBefore="True" ClipboardMode="Never" DisplayName="Type Into 'Work'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,252" sap2010:WorkflowViewState.IdRef="NTypeInto_8" InteractionMode="Simulate" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Text="[CurrentRow(&quot;work email&quot;).ToString]" Version="V5">
+                            <uix:NTypeInto.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" ContentHash="qjL3TggpM0egm0FrT2DPqw" CvElementArea="1609, 436, 259, 56" CvType="InputBox" DesignTimeRectangle="1613, 439, 251, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='13' tag='INPUT' type='email' class='bubble-element Input a1764175440060x1543' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="804c469c-a655-4341-b0ae-b5bb19f2b74e" InformativeScreenshot="fbe7f26870667c58e386f44e2bf55b31.png" IsResponsive="True" Reference="vsp21rmUb0SVFfhv5G4BeQ/kTMEXjE5qUaiZSrJpGjRpQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="40b39913-3b72-47ac-ba73-58e893b74df2" CvTextArea="1482, 447, 61, 19" CvTextArgument="Work:" CvType="Text" DesignTimeRectangle="1484, 439, 129, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Work:' class='content' type='' tag='DIV' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Work:' /&gt;" Guid="b7588070-e1bb-4f65-9a62-9cd674fd6e81" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NTypeInto.Target>
+                          </uix:NTypeInto>
+                          <If Condition="[CurrentRow(&quot;gender&quot;).ToString=&quot;Male&quot;]" DisplayName="If gender is male" sap:VirtualizedContainerService.HintSize="452,652" sap2010:WorkflowViewState.IdRef="If_1">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,254" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Male'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,190" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="263cb559-45ec-4226-8f09-1b6bb0d6ffff" ContentHash="wq30bect90GNWp3u2BA_dQ" CvTextArea="233, 518, 43, 19" CvTextArgument="Male" CvType="Text" DesignTimeRectangle="225, 516, 156, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" Guid="718c0c7a-07bf-4c0b-92a1-2432bf12fe0a" InformativeScreenshot="02b7eadd8cba15a940d0ef3cc9e54075.png" Reference="vsp21rmUb0SVFfhv5G4BeQ/PmjR1GjT_UqDe35qchB3WA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                          <uix:Target CVScreenId="263cb559-45ec-4226-8f09-1b6bb0d6ffff" CvTextArea="233, 518, 43, 19" CvTextArgument="Male" CvType="Text" DesignTimeRectangle="233, 517, 43, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Male' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Male' /&gt;" Guid="468166d4-3b0d-437c-a33e-d0204c672817" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,254" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Female'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,190" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="ea7bccf8-685d-4284-9f66-7fd52eea884d" ContentHash="rIJGdZD7WkmQBCJGnyuSVA" CvTextArea="233, 557, 67, 19" CvTextArgument="Female" CvType="Text" DesignTimeRectangle="225, 555, 156, 21" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Female' tag='LABEL' /&gt;" Guid="8e1c2ba4-4724-457d-bda9-969dc5e01a02" InformativeScreenshot="b149138e3bc64a45195e2499c164fdfd.png" Reference="vsp21rmUb0SVFfhv5G4BeQ/FCk3DiVkiUyunjL-ef5a0g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                          <uix:Target CVScreenId="ea7bccf8-685d-4284-9f66-7fd52eea884d" CvTextArea="233, 557, 67, 19" CvTextArgument="Female" CvType="Text" DesignTimeRectangle="233, 556, 67, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Female' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Female' /&gt;" Guid="2ae56377-46e7-4e08-8a94-5e88e8363d13" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                          <uix:NSelectItem DisplayName="Select Item 'State'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,200" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="[CurrentRow(&quot;state&quot;).ToString]" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Version="V5">
+                            <uix:NSelectItem.Items>
+                              <scg:List x:TypeArguments="x:String" Capacity="50">
+                                <x:String>Choose a state...</x:String>
+                                <x:String></x:String>
+                                <x:String>Alabama</x:String>
+                                <x:String>Alaska</x:String>
+                                <x:String>Arizona</x:String>
+                                <x:String>Arkansas</x:String>
+                                <x:String>California</x:String>
+                                <x:String>Colorado</x:String>
+                                <x:String>Connecticut</x:String>
+                                <x:String>Delaware</x:String>
+                                <x:String>District of Columbia</x:String>
+                                <x:String>Florida</x:String>
+                                <x:String>Georgia</x:String>
+                                <x:String>Hawaii</x:String>
+                                <x:String>Idaho</x:String>
+                                <x:String>Illinois</x:String>
+                                <x:String>Indiana</x:String>
+                                <x:String>Iowa</x:String>
+                                <x:String>Kansas</x:String>
+                                <x:String>Kentucky</x:String>
+                                <x:String>Louisiana</x:String>
+                                <x:String>Maine</x:String>
+                                <x:String>Maryland</x:String>
+                                <x:String>Massachusetts</x:String>
+                                <x:String>Michigan</x:String>
+                                <x:String>Minnesota</x:String>
+                                <x:String>Mississippi</x:String>
+                                <x:String>Missouri</x:String>
+                                <x:String>Montana</x:String>
+                                <x:String>Nebraska</x:String>
+                                <x:String>Nevada</x:String>
+                                <x:String>New Hampshire</x:String>
+                                <x:String>New Jersey</x:String>
+                                <x:String>New Mexico</x:String>
+                                <x:String>New York</x:String>
+                                <x:String>North Carolina</x:String>
+                                <x:String>North Dakota</x:String>
+                                <x:String>Ohio</x:String>
+                                <x:String>Oklahoma</x:String>
+                                <x:String>Oregon</x:String>
+                                <x:String>Pennsylvania</x:String>
+                                <x:String>Rhode Island</x:String>
+                                <x:String>South Carolina</x:String>
+                                <x:String>South Dakota</x:String>
+                                <x:String>Tennessee</x:String>
+                                <x:String>Texas</x:String>
+                                <x:String>Utah</x:String>
+                                <x:String>Vermont</x:String>
+                                <x:String>Virginia</x:String>
+                                <x:String>Washington</x:String>
+                              </scg:List>
+                            </uix:NSelectItem.Items>
+                            <uix:NSelectItem.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="89f2bcdd-a619-4a13-b6d8-f20cadb460ae" ContentHash="M1z1aSCdsE-AminhKp4Lgw" CvElementArea="674, 500, 255, 55" CvType="InputBox" DesignTimeRectangle="677, 502, 250, 51" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='SELECT' type='' class='bubble-element Dropdown dropdown-chevron' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c0806868-6374-4b4a-bf8e-3df4753f4602" InformativeScreenshot="4a3e89021fd566adc60fc287081fa4ad.png" Reference="vsp21rmUb0SVFfhv5G4BeQ/Bt6Dkm0OMUmNRpxWu9qo0w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                    <uix:Target CVScreenId="89f2bcdd-a619-4a13-b6d8-f20cadb460ae" CvTextArea="543, 510, 64, 19" CvTextArgument="State:" CvType="Text" DesignTimeRectangle="545, 502, 132, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='State:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='State:' /&gt;" Guid="bf16f489-fa67-484b-9cab-9059055655ab" SearchSteps="FuzzySelector, CV" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NSelectItem.Target>
+                          </uix:NSelectItem>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Add'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,186" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="Simulate" MouseButton="Left" ScopeIdentifier="ad4acfca-4598-4998-8d89-e2c24ef48dc9" Version="V5">
+                            <uix:NClick.KeyModifiers>
+                              <InArgument x:TypeArguments="uix:NKeyModifiers" />
+                            </uix:NClick.KeyModifiers>
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" CVScreenId="d5ecd4a8-871a-467a-8d98-3bce7193ed2a" ContentHash="ZrNIA4knQ0qkePIeUv1vug" CvElementArea="81, 623, 146, 49" CvTextArea="128, 639, 48, 21" CvTextArgument="Add" CvType="Button" DesignTimeRectangle="86, 627, 138, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Add' tag='BUTTON' /&gt;" Guid="d4432f21-5f12-4c96-9969-8561afa62df0" InformativeScreenshot="c0586bc85a2ea8fd83f1932c8b533632.png" Reference="vsp21rmUb0SVFfhv5G4BeQ/gZ3h6haXM0SRzwSyYdn1DQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                        </Sequence>
+                      </TryCatch.Try>
+                      <TryCatch.Catches>
+                        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                          <ActivityAction x:TypeArguments="s:Exception">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="486,227.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="452,167.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Error" Message="[exception.Message]" />
+                            </Sequence>
+                          </ActivityAction>
+                        </Catch>
+                      </TryCatch.Catches>
+                      <TryCatch.Finally>
+                        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="486,231.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="452,171.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Completed Processing: &quot;+CurrentRow(&quot;first name&quot;).ToString+&quot; &quot;+CurrentRow(&quot;last name&quot;).ToString]" />
+                        </Sequence>
+                      </TryCatch.Finally>
+                    </TryCatch>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1102" BrowserType="Chrome" ContentHash="2vjpynP0S0Wa8M8uqAY-Jw" IconBase64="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" InformativeScreenshot="a09d2f29131dc492833ddb72ba821b0f.jpg" Reference="vsp21rmUb0SVFfhv5G4BeQ/_PQDfgYVaUma9TO6tVF3yA" Selector="&lt;html app='chrome.exe' title='CRM' /&gt;" Url="https://www.theautomationchallenge.com/crm" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

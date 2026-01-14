@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Work Email Input Field",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "eTUWsAWhDky-P_lF1u8UTA",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/eTUWsAWhDky-P_lF1u8UTA",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T19:49:12.6314245Z",
+  "Updated": "2025-11-27T11:00:07.5383613Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

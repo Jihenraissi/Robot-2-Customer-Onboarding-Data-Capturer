@@ -1,0 +1,13 @@
+﻿{
+  "Name": "TkChild(1)",
+  "Type": "Element",
+  "Id": "oyo1dNrGUkKpYXDMkwUYkg",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/oyo1dNrGUkKpYXDMkwUYkg",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T19:05:54.6624814Z",
+  "Updated": "2025-11-26T19:05:54.6624814Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

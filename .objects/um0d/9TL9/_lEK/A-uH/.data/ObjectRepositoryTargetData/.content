@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="L5gSMJpbMEizWAK65EwXSQ" Reference="vsp21rmUb0SVFfhv5G4BeQ/A-uHK7zWo0KpHpKrAtPDKQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="19692f98-81a2-4386-93b7-6bc2ee506e8b" CvElementArea="1090, 279, 217, 41" CvType="InputBox" DesignTimeRectangle="1092, 281, 216, 41" ElementVisibilityArgument="[UiPath.UIAutomationNext.Enums.NElementVisibility.Visible]" FullSelectorArgument="&lt;wnd cls='TkChild' idx='21' /&gt;" Guid="d82d4ed6-0271-4633-af48-e622119053b1" ScopeSelectorArgument="&lt;wnd app='crm_desktop_app.exe' cls='TkTopLevel' title='The Automation Challenge | CRM App' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="19692f98-81a2-4386-93b7-6bc2ee506e8b" CvTextArea="767, 291, 108, 18" CvTextArgument="Home Phone" CvType="Text" DesignTimeRectangle="764, 281, 117, 41" FullSelectorArgument="&lt;wnd cls='TkChild' idx='22' /&gt;" Guid="eaa4761e-a77d-4095-8680-b3245d223689" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0ab8067d381dae48a34a7edee8728417.png" xmlns="">0V2VOuiVqD0eDg4u7-N5HTA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

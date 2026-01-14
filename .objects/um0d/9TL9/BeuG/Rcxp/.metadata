@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verification target",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "RcxpFnflYkSxZs38Gb1eNw",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/RcxpFnflYkSxZs38Gb1eNw",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/BeuGzybRk06MKHPG6fK-zA",
+  "Created": "2025-11-27T10:45:24.7545405Z",
+  "Updated": "2025-11-27T10:45:24.7545405Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

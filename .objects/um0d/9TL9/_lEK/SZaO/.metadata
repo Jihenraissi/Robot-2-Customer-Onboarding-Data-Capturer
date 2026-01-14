@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Dropdown Container",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "SZaOdJbR0EORuvjMq9pFGA",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/SZaOdJbR0EORuvjMq9pFGA",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T20:50:51.6985696Z",
+  "Updated": "2025-11-27T11:02:55.2970991Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

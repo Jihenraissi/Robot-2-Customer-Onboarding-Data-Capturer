@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Home Phone Input Field",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "A-uHK7zWo0KpHpKrAtPDKQ",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/A-uHK7zWo0KpHpKrAtPDKQ",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T19:49:42.563355Z",
+  "Updated": "2025-11-27T11:00:34.5361439Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

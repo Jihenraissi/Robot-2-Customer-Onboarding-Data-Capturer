@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YkS_oumCnESqNupLcysKOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e83e0c06-a6d5-4d12-ba36-2351082772b5" CvTextArea="1, 52, 130, 21" CvTextArgument="Prefer not to say" CvType="Text" DesignTimeRectangle="1, 52, 130, 21" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="cc5ee863-e713-4b9a-b2d3-c28585573228" ScopeSelectorArgument="&lt;wnd app='crm_desktop_app.exe' cls='TkTopLevel' title='popdown' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cb7af164202dbe0b22e2741f0ec5f118.png" xmlns="">0Cx9JAmxwOUGRzzpwkfIrkg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

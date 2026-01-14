@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Personal Email Input Field",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Jof0UgHWXU-f9Qn2PjCugw",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/Jof0UgHWXU-f9Qn2PjCugw",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T19:32:41.810894Z",
+  "Updated": "2025-11-27T11:01:17.1123665Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

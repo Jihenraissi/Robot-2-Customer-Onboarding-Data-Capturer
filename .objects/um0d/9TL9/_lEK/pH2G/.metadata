@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Address Input Field",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "pH2GBATOdU-0QP1WbXCKVA",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/pH2GBATOdU-0QP1WbXCKVA",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T19:45:44.5234389Z",
+  "Updated": "2025-11-27T10:55:13.0969463Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

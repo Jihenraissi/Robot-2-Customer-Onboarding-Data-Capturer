@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Gender Dropdown",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "R_Ld_q1Ghky2yVPj3K8INw",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/R_Ld_q1Ghky2yVPj3K8INw",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T20:10:43.4342902Z",
+  "Updated": "2025-11-27T11:02:20.8757888Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

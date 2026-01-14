@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Prefer not to say",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "xz6kJagb6k-RpFBk0S13WQ",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/xz6kJagb6k-RpFBk0S13WQ",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_lEKUwigCECrbgjEMiSUZg",
+  "Created": "2025-11-26T20:22:39.224257Z",
+  "Updated": "2025-11-26T20:22:39.224257Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

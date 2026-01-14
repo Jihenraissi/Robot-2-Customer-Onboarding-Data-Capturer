@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "gZ3h6haXM0SRzwSyYdn1DQ",
+  "Reference": "vsp21rmUb0SVFfhv5G4BeQ/gZ3h6haXM0SRzwSyYdn1DQ",
+  "ParentRef": "vsp21rmUb0SVFfhv5G4BeQ/_PQDfgYVaUma9TO6tVF3yA",
+  "Created": "2025-11-26T16:42:02.6366036Z",
+  "Updated": "2025-11-26T16:42:02.6366036Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
